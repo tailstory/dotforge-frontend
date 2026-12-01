@@ -15,17 +15,17 @@
     "test:headed": "playwright test --headed"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.7",
-    "@astrojs/preact": "^6.1.5",
+    "@astrojs/cloudflare": "^14.4.9",
+    "@astrojs/preact": "^6.1.6",
     "@dotforge/core": "^0.9.1",
-    "astro": "^7.4.11",
-    "lucide-preact": "^1.72.0",
+    "astro": "^7.4.13",
+    "lucide-preact": "^1.79.0",
     "preact": "^11.2.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "@biomejs/biome": "2.6.7",
-    "@playwright/test": "^1.65.0",
+    "@biomejs/biome": "2.6.9",
+    "@playwright/test": "^1.65.1",
     "@types/node": "^26.6.6",
     "typescript": "^6.0.3",
     "wrangler": "^4.160.1"
