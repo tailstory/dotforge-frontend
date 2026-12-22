@@ -28,7 +28,7 @@
     "@playwright/test": "^1.65.1",
     "@types/node": "^26.6.6",
     "typescript": "^6.0.3",
-    "wrangler": "^4.160.1"
+    "wrangler": "^4.171.0"
   },
   "engines": {
     "node": ">=24.12.0"
